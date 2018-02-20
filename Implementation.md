@@ -1,5 +1,7 @@
-# POST /bib/
-# POST /bib/{id}
-# GET /bib/{id}
-# POST /bib/{id}/lock
-# DELETE /bib/{id}/lock
+# bib
+## POST /records
+## POST /records/{id}
+## GET /records/{id}
+## POST /records/{id}/lock
+## GET /records/{id}/lock
+## DELETE /records/{id}/lock
